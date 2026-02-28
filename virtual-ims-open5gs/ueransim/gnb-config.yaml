@@ -1,0 +1,4 @@
+gNB:
+  nci: 100
+  tac: 1
+  plmn: { mcc: 001, mnc: 01 }

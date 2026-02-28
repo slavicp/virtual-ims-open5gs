@@ -1,0 +1,7 @@
+UE:
+  imsi: 001010000000001
+  plmn:
+    homeMcc: 001
+    homeMnc: 01
+    mcc: 001
+    mnc: 01

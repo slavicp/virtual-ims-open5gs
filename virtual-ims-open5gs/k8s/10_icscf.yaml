@@ -1,0 +1,18 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: icscf
+  namespace: core
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: icscf
+  template:
+    metadata:
+      labels:
+        app: icscf
+    spec:
+      containers:
+      - name: icscf
+        image: kamailio/kamailio:latest

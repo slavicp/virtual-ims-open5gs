@@ -1,0 +1,20 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: upf
+  namespace: core
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: upf
+  template:
+    metadata:
+      labels:
+        app: upf
+    spec:
+      hostNetwork: true
+      containers:
+      - name: upf
+        image: open5gs/open5gs:latest
+        args: ["open5gs-upfd"]
